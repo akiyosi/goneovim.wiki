@@ -1,3 +1,4 @@
+* [Gonvim config](#version)
 * [Version](#version)
 * [Modern UI](#modern-ui)
   * [Statusline](#disable-statusline)
@@ -9,6 +10,27 @@
 * [Workspace](#workspace)
 * [Markdown Preview](#markdown-preview)
 * [Font](#font-and-line-spacing)
+
+### Gonvim config
+Gonvim editor config file is following.
+```
+~/.gonvim/gonvimrc
+```
+
+This file is INI style configfile.
+``` ini
+[workspace]
+# Whether tp display the workspace side widget at startup
+display = true
+# path display format
+#   full: fullpath, 
+#   name: directory name only, 
+#   minimum: only the last directory is full name, middle directory is short form
+path = name
+# restore the previous sessions if there are exists.
+restoresession = false
+```
+
 
 ### Version
 
@@ -52,7 +74,7 @@ let g:gonvim_start_fullscreen = 1
 
 To set up fuzzy finder :
 
-* Install [dzhou121/gonvim-fuzzy](https://github.com/dzhou121/gonvim-fuzzy).
+* Install [akiyosi/gonvim-fuzzy](https://github.com/dzhou121/gonvim-fuzzy).
 
 Add any these in your `init.vim` file based on your plugin manager.
 
