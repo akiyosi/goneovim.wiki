@@ -74,14 +74,14 @@ let g:gonvim_start_fullscreen = 1
 
 To set up fuzzy finder :
 
-* Install [akiyosi/gonvim-fuzzy](https://github.com/dzhou121/gonvim-fuzzy).
+* Install [akiyosi/gonvim-fuzzy](https://github.com/akiyosi/gonvim-fuzzy).
 
 Add any these in your `init.vim` file based on your plugin manager.
 
 ```vim
-Plug 'dzhou121/gonvim-fuzzy'       " Vim plug
-Neobundle 'dzhou121/gonvim-fuzzy'  " Neobundle
-Plugin 'dzhou121/gonvim-fuzzy'     " Vundle
+Plug 'akiyosi/gonvim-fuzzy'       " Vim plug
+Neobundle 'akiyosi/gonvim-fuzzy'  " Neobundle
+Plugin 'akiyosi/gonvim-fuzzy'     " Vundle
 ```
 
 Now you have the following commands available for fuzzy gui search:
