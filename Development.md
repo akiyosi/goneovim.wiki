@@ -15,7 +15,7 @@ Clone this repository and doing some code generation
 
 ```
 $> go get -d github.com/akiyosi/gonvim/editor/
-$> cd GOPATH/github.com/akiyosi/gonvim/editor/
+$> cd GOPATH/github.com/akiyosi/gonvim/cmd/gonvim
 $> qtmoc
 ```
 
