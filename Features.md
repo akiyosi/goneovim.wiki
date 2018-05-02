@@ -1,8 +1,6 @@
 * [Modern UI](#tabline-statusline-lint-message-command-line-and-message)
 * [Fuzzy finder](#fuzzy-finder-in-gui)
-* [Workspace](#workspace)
 * [Markdown Preview](#markdown-preview)
-* [Autocomplete](#autocomplete-menu-and-function-signature)
 
 ### Tabline, Statusline, Lint Message, Command line and Message
 
@@ -20,15 +18,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/images/fuzzy.png)
 
-### Workspace
-
-![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/screenshots/workspace.png)
-
 ### Markdown Preview
 
-![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/screenshots/markdown.png)
+![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/images/markdown.png)
 
-### Autocomplete Menu and Function signature
-
-![Readme](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/screenshots/popup.png)
-![Readme](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/screenshots/signature.png)
