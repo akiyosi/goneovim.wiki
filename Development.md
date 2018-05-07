@@ -1,8 +1,9 @@
 ## Install Dependencies
 
-Install Qt (https://www1.qt.io/download-open-source/)
+#### Install Qt
+In macOS, please install the Qt of HomeBrew Version. It is failed to build Gonvim in Official Qt.
 
-Install Qt go bindings
+#### Install Qt go bindings
 
 ```
 $> go get -u -v github.com/therecipe/qt/cmd/...
@@ -11,7 +12,7 @@ $> qtsetup
 
 ## Building
 
-Clone this repository and doing some code generation
+#### Clone this repository and doing some code generation
 
 ```
 $> go get -d github.com/akiyosi/gonvim/editor/
@@ -19,21 +20,23 @@ $> cd GOPATH/github.com/akiyosi/gonvim/cmd/gonvim
 $> qtmoc
 ```
 
-Now you can build and run
+#### Build
 
 ```
-$> qtsetup build desktop
+$> qtdeploy build desktop
 ```
 
-If you want to get a target release different from your OS, build as follows, for example.
-for Windows 64bit on macos:
+#### Build for other OS
+If you want to get a target release different from your OS, build as follows.
+
+For Windows 64bit in macOS:
 ```
 $> docker pull therecipe/qt:windows_64_static
 $> qtdeploy -docker build windows_64_shared
 ```
 
 ## Known Issues
-Builds for Windows targets will fail depending on the environment. Please make the following modifications and build.
+Builds will fail depending on a environment. Please make the following modifications and build.
 ```
 gonvim/editor/editor.go:363
 -	char := core.NewQChar11(c)
