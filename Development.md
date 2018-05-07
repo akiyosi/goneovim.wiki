@@ -16,7 +16,7 @@ $> qtsetup
 
 ```
 $> go get -d github.com/akiyosi/gonvim/editor/
-$> cd GOPATH/github.com/akiyosi/gonvim/cmd/gonvim
+$> cd $GOPATH/github.com/akiyosi/gonvim/cmd/gonvim
 $> qtmoc
 ```
 
