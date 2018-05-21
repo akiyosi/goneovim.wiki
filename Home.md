@@ -2,6 +2,7 @@
 
 * [Features](Features)
 * [Configurations](Configurations)
+* [FAQ](FAQ)
 
 ### Contributing
 
