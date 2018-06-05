@@ -29,6 +29,8 @@ display = true
 path = name
 # restore the previous sessions if there are exists.
 restoresession = false
+# width of workspace side widget
+width = 300
 ```
 
 
