@@ -31,6 +31,13 @@ path = name
 restoresession = false
 # width of workspace side widget
 width = 300
+# The number of register copied to clipboard.
+# You can use it instead of `set clipboard=unnamed,unnamedplus`
+# The text copied to the clipboard in the external application is stored in the same
+# register by calling :GonvimPasteFromSystemClipBoard
+# e.g. The following mapping is useful
+# inoremap <D-v> <Esc>:GonvimPasteFromSystemClipBoard<CR>a
+registernum = 0
 ```
 
 
