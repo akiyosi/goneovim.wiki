@@ -1,5 +1,14 @@
 ## FAQ
 
+#### The character string of register garbled !
+You should set `LANG` environment variable in `init.vim` or `vimrc`.
+
+e.g.
+
+```
+  let $LANG = "ja_JP.UTF-8"
+```
+
 #### An error occured when execute gonvim.sh in linux
 
 If you encounter an error messages similar to the following, please execute `apt-get install libqt5x11extras5`.

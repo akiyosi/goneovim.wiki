@@ -19,6 +19,13 @@ Gonvim editor config file is following.
 
 This file is INI style configfile.
 ``` ini
+# Enable to copy yanked test to system clipboard in Gonvim.
+# Use it instead of `set clipboard=unnamed,unnamedplus` because the setting is slow.
+# e.g. The following mapping is useful
+# nnoremap <Space>p <C-o>"*p
+# inoremap <D-v> <C-o>"*p
+clipboard = true
+
 [workspace]
 # Whether tp display the workspace side widget at startup
 display = true
@@ -31,13 +38,6 @@ path = name
 restoresession = false
 # width of workspace side widget
 width = 300
-# The number of register copied to clipboard.
-# You can use it instead of `set clipboard=unnamed,unnamedplus`
-# The text copied to the clipboard in the external application is stored in the same
-# register by calling :GonvimPasteFromSystemClipBoard
-# e.g. The following mapping is useful
-# inoremap <D-v> <Esc>:GonvimPasteFromSystemClipBoard<CR>a
-registernum = 0
 ```
 
 
