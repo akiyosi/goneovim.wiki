@@ -19,25 +19,28 @@ Gonvim editor config file is following.
 
 This file is INI style configfile.
 ``` ini
-# Enable to copy yanked test to system clipboard in Gonvim.
-# Use it instead of `set clipboard=unnamed,unnamedplus` because the setting is slow.
-# e.g. The following mapping is useful
-# nnoremap <Space>p <C-o>"*p
-# inoremap <D-v> <C-o>"*p
+# Use Clipboard
 clipboard = true
 
-[workspace]
-# Whether tp display the workspace side widget at startup
+[navigation]
+# Display the side navigation widget
 display = true
-# path display format
-#   full: fullpath, 
-#   name: directory name only, 
-#   minimum: only the last directory is full name, middle directory is short form
-path = name
-# restore the previous sessions if there are exists.
-restoresession = false
-# width of workspace side widget
+
+# the width of side widget
 width = 300
+
+[workspace]
+# restore the previous sessions when gonvim start up.
+restoresession = false
+
+# path display format in workspace
+# full: fullpath, 
+# name: directory name only, 
+# minimum: only the last directory is full name, middle directory is short form
+path = minimum
+
+[dein]
+# dein GUI settings
 ```
 
 
