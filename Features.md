@@ -1,6 +1,8 @@
 * [Modern UI](#tabline-statusline-lint-message-command-line-and-message)
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Markdown Preview](#markdown-preview)
+* [MiniMap](#minimap)
+* [Dein.vim GUI](#dein-gui)
 
 ### Tabline, Statusline, Lint Message, Command line and Message
 
