@@ -2,7 +2,7 @@
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Markdown Preview](#markdown-preview)
 * [MiniMap](#minimap)
-* [Dein.vim GUI](#dein-gui)
+* [Dein.vim GUI](#deinvim-gui)
 
 ### Tabline, Statusline, Lint Message, Command line and Message
 
