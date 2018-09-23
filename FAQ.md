@@ -11,7 +11,13 @@ e.g.
 
 #### An error occured when execute gonvim.sh in linux
 
-If you encounter an error messages similar to the following, please execute `apt-get install libqt5x11extras5`.
+##### If you get the following error, execute `export QTWEBENGINE_DISABLE_SANDBOX=1`
+
+```
+Running as root without --no-sandbox is not supported. See https://crbug.com/638180.
+```
+
+##### If you encounter an error messages similar to the following, please execute `apt-get install libqt5x11extras5`.
 
 ```
 This application failed to start because it could not find or load the Qt platform plugin "xcb"
