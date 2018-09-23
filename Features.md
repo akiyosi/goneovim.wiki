@@ -22,3 +22,9 @@
 
 ![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/images/markdown.png)
 
+### MiniMap
+![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/images/0.3.0.png)
+
+### Dein.vim GUI
+![](https://raw.githubusercontent.com/wiki/akiyosi/gonvim/images/0.3.0-dein.png)
+

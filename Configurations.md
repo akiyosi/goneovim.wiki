@@ -14,33 +14,36 @@
 ### Gonvim config
 Gonvim editor config file is following.
 ```
-~/.gonvim/gonvimrc
+~/.gonvim/setting.toml
 ```
 
-This file is INI style configfile.
-``` ini
-# Use Clipboard
+Setting in toml format as follows.
+``` toml
+[editor]
 clipboard = true
 
-[navigation]
-# Display the side navigation widget
-display = true
+[miniMap]
+visible = true
 
-# the width of side widget
+[scrollBar]
+visible = true
+
+[activityBar]
+visible = true
+dropshadow = false
+
+[sideBar]
+visible = false
+dropshadow = false
 width = 300
+accentColor = "#519aba"
 
 [workspace]
-# restore the previous sessions when gonvim start up.
-restoresession = false
-
-# path display format in workspace
-# full: fullpath, 
-# name: directory name only, 
-# minimum: only the last directory is full name, middle directory is short form
-path = minimum
+pathStyle = "minimum"
+restoreSession = false
 
 [dein]
-# dein GUI settings
+tomlFile = '/Users/akiyosi/.config/nvim/dein.toml'
 ```
 
 
@@ -122,9 +125,27 @@ GonvimWorkspaceSwitch n  -  Switch to workspace n
 GonvimMarkdown           - Toggle markdown preview window
 ```
 
-## Miscellaneous Configuration
+### MiniMap
 
-#### Font and Line spacing
+This is a trial features at 0.3.0 and displays the contents of the buffer saved as a file.
+
+```
+GonvimMiniMap           - Toggle minimap window
+```
+
+### Dein GUI
+
+This is a trial features at 0.3.0.
+Provide easy access to manage plugin in dein.vim.
+
+* Install [Shougo/dein.vim](https://github.com/Shougo/dein.vim).
+* Set up a toml file to `dein#load_toml` of dein.vim in `init.vim`
+* Set up setting.toml of Gonvim
+
+Note. This feature might destroy the toml file that is set to setting.toml. It is recommended to back up.
+
+
+### Font and Line spacing
 
 To change font and line spacing
 
