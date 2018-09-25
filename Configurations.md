@@ -9,10 +9,13 @@
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Workspace](#workspace)
 * [Markdown Preview](#markdown-preview)
+* [Minimap](#minimap)
+* [Dein.vim GUI](#deinvim-gui)
 * [Font](#font-and-line-spacing)
 
 ### Gonvim config
 Gonvim editor config file is following.
+
 ```
 ~/.gonvim/setting.toml
 ```
@@ -125,6 +128,8 @@ GonvimWorkspaceSwitch n  -  Switch to workspace n
 GonvimMarkdown           - Toggle markdown preview window
 ```
 
+Note. This feature is not support for windows.
+
 ### MiniMap
 
 This is a trial features at 0.3.0 and displays the contents of the buffer saved as a file.
@@ -133,7 +138,7 @@ This is a trial features at 0.3.0 and displays the contents of the buffer saved 
 GonvimMiniMap           - Toggle minimap window
 ```
 
-### Dein GUI
+### Dein.vim GUI
 
 This is a trial features at 0.3.0.
 Provide easy access to manage plugin in dein.vim.
