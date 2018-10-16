@@ -23,7 +23,21 @@ Gonvim editor config file is following.
 Setting in toml format as follows.
 ``` toml
 [editor]
+# Editor minimum width (>= 800)
+width = 1000
+# Editor minimum height (>= 600)
+height = 800
+# Gonvim copy the yank text to clipboad
 clipboard = true
+# Editor font-family, font-size, linespace.
+#  Note: If you want to control the font, linespace with the neovim command, you need 'equalsraf/neovim-gui-shim'.
+fontFamily = "FuraCode Nerd Font Mono"
+fontsize = 14
+linespace = 10
+# Editor cursor blink
+cursorBlink = true
+# Disable IME in Normal mode
+disableIMEinNormal = true
 
 [miniMap]
 visible = true
@@ -42,7 +56,11 @@ width = 300
 accentColor = "#519aba"
 
 [workspace]
+# name: directoryname
+# full: /path/to/directoryname
+# minimum: /p/t/directoryname
 pathStyle = "minimum"
+# Restore session-information that was ended without being saved
 restoreSession = false
 
 [dein]
@@ -74,12 +92,6 @@ let g:gonvim_draw_tabline = 0
 
 ```vim
 let g:gonvim_draw_lint = 0
-```
-
-##### Disable drawing of split by gonvim
-
-```vim
-let g:gonvim_draw_split = 0
 ```
 
 ##### Start in fullscreen mode
