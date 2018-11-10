@@ -39,6 +39,17 @@ cursorBlink = true
 # Disable IME in Normal mode
 disableIMEinNormal = true
 
+[statusLine]
+# textLabel / icon / background / none, default is "textLabel"
+modeIndicatorType = "background"
+# color for textLabel / background color for mode indicator
+normalModeColor = "#123456"
+commandModeColor = "#123456"
+insertModeColor = "#123456"
+replaceModeColor = "#123456"
+visualModeColor = "#123456"
+termnalModeColor = "#123456"
+
 [miniMap]
 visible = true
 
