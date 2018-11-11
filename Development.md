@@ -5,7 +5,7 @@ In macOS, please install the Qt of HomeBrew Version. It is failed to build Gonvi
 
 ```bash
 $> brew install qt
-$> export QT_HOMEBREW=true // To avoid error: PANI[0000] failed to find QT_DIR  
+$> export QT_HOMEBREW=true # To avoid error: PANI[0000] failed to find QT_DIR  
 ```
 
 #### Install Qt go bindings
