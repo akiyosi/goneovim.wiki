@@ -37,7 +37,7 @@ $> qtdeploy -docker build windows_64_shared
 
 ## Known Issues
 Builds will fail depending on a environment. Please make the following modifications and build.
-```
+```diff
 gonvim/editor/editor.go:363
 -	char := core.NewQChar11(c)
 +	char := core.NewQChar9(c)
