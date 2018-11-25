@@ -63,9 +63,6 @@ visible = true
 [miniMap]
 visible = true
 
-[scrollBar]
-visible = true
-
 [activityBar]
 visible = true
 dropshadow = false
