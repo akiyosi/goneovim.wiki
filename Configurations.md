@@ -1,11 +1,4 @@
 * [Gonvim config](#version)
-* [Version](#version)
-* [Modern UI](#modern-ui)
-  * [Statusline](#disable-statusline)
-  * [Tabline](#disable-tabline)
-  * [Lint](#disable-the-lint-message-popup)
-  * [Split](#disable-drawing-of-split-by-gonvim)
-  * [Full screen](#start-in-fullscreen-mode)
 * [Fuzzy finder](#fuzzy-finder-in-gui)
 * [Workspace](#workspace)
 * [Markdown Preview](#markdown-preview)
@@ -30,7 +23,6 @@ height = 800
 # Gonvim copy the yank text to clipboad
 clipboard = true
 # Editor font-family, font-size, linespace.
-#  Note: If you want to control the font, linespace with the neovim command, you need 'equalsraf/neovim-gui-shim'.
 fontFamily = "FuraCode Nerd Font Mono"
 fontsize = 14
 linespace = 10
@@ -38,17 +30,35 @@ linespace = 10
 cursorBlink = true
 # Disable IME in Normal mode
 disableIMEinNormal = true
+# start fullscreen
+startFullScreen = true
+# load vimscript after setting of g:gonvim_running=1
+ginitvim = '''
+  set guifont=FuraCode\ Nerd\ Font\ Mono:h14
+  if g:gonvim_running == 1
+    set laststatus=0
+  endif
+'''
 
 [statusLine]
-# textLabel / icon / background / none, default is "textLabel"
-modeIndicatorType = "background"
-# color for textLabel / background color for mode indicator
+visible = true
+# textLabel / icon / background / none
+modeIndicatorType = "icon"
 normalModeColor = "#123456"
 commandModeColor = "#123456"
 insertModeColor = "#123456"
 replaceModeColor = "#123456"
 visualModeColor = "#123456"
 termnalModeColor = "#123456"
+
+[tabline]
+visible = true
+
+[lint]
+visible = true
+
+[scrollBar]
+visible = true
 
 [miniMap]
 visible = true
@@ -78,38 +88,6 @@ restoreSession = false
 tomlFile = '/Users/akiyosi/.config/nvim/dein.toml'
 ```
 
-
-### Version
-
-```
-GonvimVersion           - Show Gonvim version
-```
-
-### Modern UI
-
-##### Disable Statusline
-
-```vim
-let g:gonvim_draw_statusline = 0
-```
-
-##### Disable Tabline
-
-```vim
-let g:gonvim_draw_tabline = 0
-```
-
-##### Disable the lint message popup
-
-```vim
-let g:gonvim_draw_lint = 0
-```
-
-##### Start in fullscreen mode
-
-```vim
-let g:gonvim_start_fullscreen = 1
-```
 
 ### Fuzzy finder in GUI
 
@@ -151,8 +129,6 @@ GonvimWorkspaceSwitch n  -  Switch to workspace n
 GonvimMarkdown           - Toggle markdown preview window
 ```
 
-Note. This feature is not support for windows.
-
 ### MiniMap
 
 This is a trial features at 0.3.0 and displays the contents of the buffer saved as a file.
@@ -175,21 +151,12 @@ Note. This feature might destroy the toml file that is set to setting.toml. It i
 
 ### Font and Line spacing
 
-To change font and line spacing
+To change font and line spacing, configure `set guifont=hoge:h13` and `set linespace=11` to the `ginitvim` key of the `editor` table in `setting.toml`.
 
-* Install [equalsraf/neovim-gui-shim](https://github.com/equalsraf/neovim-gui-shim)
-
-Add any these in your `init.vim` file based on your plugin manager.
-
-```vim
-Plug 'equalsraf/neovim-gui-shim'       " Vim plug
-Neobundle 'equalsraf/neovim-gui-shim'  " Neobundle
-Plugin 'equalsraf/neovim-gui-shim'     " Vundle
-```
-
-* Now use the following in your `ginit.vim`
-
-```vim
-GuiFont Monaco:h13
-GuiLinespace 8
+``` toml
+[editor]
+ginitvim = '''
+  set guifont=FuraCode\ Nerd\ Font\ Mono:h13
+  set linespace=11
+'''
 ```
