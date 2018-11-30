@@ -15,74 +15,73 @@ Gonvim editor config file is following.
 
 Setting in toml format as follows.
 ``` toml
-[editor]
+[Editor]
 # Editor minimum width (>= 800)
-width = 1000
+Width = 800
 # Editor minimum height (>= 600)
-height = 800
-# Gonvim copy the yank text to clipboad
-clipboard = true
+Height = 600
 # Editor font-family, font-size, linespace.
-fontFamily = "FuraCode Nerd Font Mono"
-fontsize = 14
-linespace = 10
+FontFamily = "Monospace"
+FontSize = 14
+Linespace = 0
+# Gonvim copy the yank text to clipboad
+Clipboard = false
 # Editor cursor blink
-cursorBlink = true
+CursorBlink = false
 # Disable IME in Normal mode
-disableIMEinNormal = true
-# start fullscreen
-startFullScreen = true
+DisableImeInNormal = false
 # load vimscript after setting of g:gonvim_running=1
-ginitvim = '''
-  set guifont=FuraCode\ Nerd\ Font\ Mono:h14
-  if g:gonvim_running == 1
-    set laststatus=0
-  endif
+GinitVim = '''
+  	set guifont=FuraCode\ Nerd\ Font\ Mono:h14
 '''
+# start fullscreen
+StartFullscreen = false
 
-[statusLine]
-visible = true
+[Statusline]
+Visible = true
 # textLabel / icon / background / none
-modeIndicatorType = "icon"
-normalModeColor = "#123456"
-commandModeColor = "#123456"
-insertModeColor = "#123456"
-replaceModeColor = "#123456"
-visualModeColor = "#123456"
-termnalModeColor = "#123456"
+ModeIndicatorType = "textLabel"
+# Color setting per vim-modes, if you want to change
+NormalModeColor = "#3cabeb"
+CommandModeColor = "#5285b8"
+InsertModeColor = "#2abcb4"
+ReplaceModeColor = "#ff8c0a"
+VisualModeColor = "#9932cc"
+TerminalModeColor = "#778899"
 
-[tabline]
-visible = true
+[Tabline]
+Visible = true
 
-[lint]
-visible = true
+[Lint]
+Visible = true
 
-[scrollBar]
-visible = true
+[ScrollBar]
+Visible = true
 
-[miniMap]
-visible = true
+[ActivityBar]
+Visible = true
+DropShadow = false
 
-[activityBar]
-visible = true
-dropshadow = false
+[MiniMap]
+Visible = false
 
-[sideBar]
-visible = false
-dropshadow = false
-width = 300
-accentColor = "#519aba"
+[SideBar]
+Visible = false
+DropShadow = false
+Width = 300
+AccentColor = "#5596ea"
 
-[workspace]
+[Workspace]
 # name: directoryname
 # full: /path/to/directoryname
 # minimum: /p/t/directoryname
-pathStyle = "minimum"
+PathStyle = "minimum"
 # Restore session-information that was ended without being saved
-restoreSession = false
+RestoreSession = false
 
-[dein]
-tomlFile = '/Users/akiyosi/.config/nvim/dein.toml'
+[Dein]
+# toml file path for dein.vim
+TomlFile = '/root/.config/nvim/dein.toml'
 ```
 
 
