@@ -79,7 +79,7 @@ PathStyle = "minimum"
 # Restore session-information that was ended without being saved
 RestoreSession = false
 # File open command in gonvim file explorer
-FileExplorerOpenCmd = ":tabew"
+FileExplorerOpenCmd = ":tabnew"
 
 
 [Dein]
