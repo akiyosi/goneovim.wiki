@@ -181,7 +181,7 @@ To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.
   augroup GonvimAuFileExpolorer
     autocmd!
   augroup end
-  augroup GonvimMinimap
+  augroup GonvimAuMinimap
     autocmd!
   augroup end
   augroup GonvimAuScrollBar
