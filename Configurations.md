@@ -166,25 +166,25 @@ ginitvim = '''
 To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.toml`.
 
 ```
-  augroup Gonvim
+  augroup GonvimAu
     autocmd!
   augroup end
-  augroup GonvimStatusline
+  augroup GonvimAuStatusline
     autocmd!
   augroup end
-  augroup GonvimLint
+  augroup GonvimAuLint
     autocmd!
   augroup end
-  augroup GonvimMarkdown
+  augroup GonvimAuMd
     autocmd!
   augroup end
-  augroup GonvimFileExpolorer
+  augroup GonvimAuFileExpolorer
     autocmd!
   augroup end
   augroup GonvimMinimap
     autocmd!
   augroup end
-  augroup GonvimScrollBar
+  augroup GonvimAuScrollBar
     autocmd!
   augroup end
 ```
