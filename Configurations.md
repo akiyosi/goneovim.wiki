@@ -78,6 +78,9 @@ AccentColor = "#5596ea"
 PathStyle = "minimum"
 # Restore session-information that was ended without being saved
 RestoreSession = false
+# File open command in gonvim file explorer
+FileExplorerOpenCmd = ":tabew"
+
 
 [Dein]
 # toml file path for dein.vim
