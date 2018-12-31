@@ -5,6 +5,7 @@
 * [Minimap](#minimap)
 * [Dein.vim GUI](#deinvim-gui)
 * [Font](#font-and-line-spacing)
+* [Disable Gonvim UI](#disable-gonvim-ui)
 
 ### Gonvim config
 Gonvim editor config file is following.
@@ -158,4 +159,32 @@ ginitvim = '''
   set guifont=FuraCode\ Nerd\ Font\ Mono:h13
   set linespace=11
 '''
+```
+
+### Disable Gonvim UI
+
+To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.toml`.
+
+```
+  augroup Gonvim
+    autocmd!
+  augroup end
+  augroup GonvimStatusline
+    autocmd!
+  augroup end
+  augroup GonvimLint
+    autocmd!
+  augroup end
+  augroup GonvimMarkdown
+    autocmd!
+  augroup end
+  augroup GonvimFileExpolorer
+    autocmd!
+  augroup end
+  augroup GonvimMinimap
+    autocmd!
+  augroup end
+  augroup GonvimScrollBar
+    autocmd!
+  augroup end
 ```
