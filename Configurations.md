@@ -4,6 +4,7 @@
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
 * [Dein.vim GUI](#deinvim-gui)
+* [Remote Attachment](#remote-attachment)
 * [Font](#font-and-line-spacing)
 * [Disable Gonvim UI](#disable-gonvim-ui)
 
@@ -147,6 +148,21 @@ Provide easy access to manage plugin in dein.vim.
 * Set up setting.toml of Gonvim
 
 Note. This feature might destroy the toml file that is set to setting.toml. It is recommended to back up.
+
+
+### Remote Attachment
+Gonvim supports remote attachment.
+Usage is the same as neovim-qt [remote attachment](https://github.com/equalsraf/neovim-qt/wiki/Remote-attachment).
+
+Usage:
+
+```
+gonvim --server ~/.local/nvim_remotes/ubuntu
+gonvim --server {host}:{port}
+```
+
+Note:
+In the remote attachment, workspace, file-explorer, Dein GUI are not supported.
 
 
 ### Font and Line spacing
