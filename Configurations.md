@@ -50,6 +50,10 @@ InsertModeColor = "#2abcb4"
 ReplaceModeColor = "#ff8c0a"
 VisualModeColor = "#9932cc"
 TerminalModeColor = "#778899"
+# Statusline component
+# Left = [ "mode", "filepath", "filename" ]
+# Right = [ "message", "git", "filetype", "fileformat", "fileencoding", "curpos", "lint" ]
+
 
 [Tabline]
 Visible = true
