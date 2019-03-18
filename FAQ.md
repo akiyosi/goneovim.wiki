@@ -1,5 +1,3 @@
-## FAQ
-
 ## Q. I got garbled characters
 You should set `LANG` environment variable in `init.vim` or `vimrc`.
 
