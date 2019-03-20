@@ -26,6 +26,11 @@ Height = 600
 FontFamily = "Monospace"
 FontSize = 14
 Linespace = 0
+# neovim extend feature
+ExtCmdline = false
+ExtWildmenu = true
+ExtPopupmenu = true
+ExtTabline  = true
 # Gonvim copy the yank text to clipboad
 Clipboard = false
 # Editor cursor blink
