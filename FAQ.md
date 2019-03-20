@@ -16,3 +16,12 @@ Try to execute `export QTWEBENGINE_DISABLE_SANDBOX=1`
 #### I got an error: `This application failed to start because it could not find or load the Qt platform plugin "xcb" in "".` and very long stack.
 
 Try to execute `apt-get install libqt5x11extras5`.
+
+## Q. How to set an application icon in linux
+
+Modify `Exec` and `Icon` in the `gonvim.desktop` file, and register on the desktop or the dock.
+
+```
+Exec=/path/to/gonvim/gonvim.sh
+Icon=/path/to/gonvim.ico
+```
