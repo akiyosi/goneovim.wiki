@@ -1,14 +1,12 @@
-* [Gonvim config](#version)
-* [Fuzzy finder](#fuzzy-finder-in-gui)
+* [Configiguration](#configurattion)
 * [Workspace](#workspace)
+* [Fuzzy finder](#fuzzy-finder)
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
-* [Dein.vim GUI](#deinvim-gui)
 * [Remote Attachment](#remote-attachment)
-* [Font](#font-and-line-spacing)
 * [Disable Gonvim UI](#disable-gonvim-ui)
 
-### Goneovim configiguration
+### Configiguration
 Goneovim config file is the following.
 
 ```
@@ -16,6 +14,7 @@ Goneovim config file is the following.
 ```
 
 Setting in toml format as follows.
+
 ``` toml
 [Editor]
 # Editor minimum width (>= 800)
@@ -91,7 +90,19 @@ RestoreSession = false
 ```
 
 
-### Fuzzy finder in GUI
+
+### Workspace
+
+You can use the following commands to control workspace
+
+```
+GonvimWorkspaceNew       -  Create a new workspace
+GonvimWorkspaceNext      -  Switch to the next workspace
+GonvimWorkspacePrevious  -  Switch to the previous workspace
+GonvimWorkspaceSwitch n  -  Switch to workspace n
+```
+
+### Fuzzy finder
 
 To set up fuzzy finder :
 
@@ -114,27 +125,53 @@ GonvimFuzzyAg      - For runing FZF_AG ( searches current directory )
 GonvimFuzzyBuffers - For searching opened Buffers
 ```
 
-### Workspace
-
-You can use the following commands to control workspace
-
-```
-GonvimWorkspaceNew       -  Create a new workspace
-GonvimWorkspaceNext      -  Switch to the next workspace
-GonvimWorkspacePrevious  -  Switch to the previous workspace
-GonvimWorkspaceSwitch n  -  Switch to workspace n
-```
-
 ### Markdown Preview
 
 ```
 GonvimMarkdown           - Toggle markdown preview window
 ```
 
+## External file explorer
+
+```
+GonvimFilerOpen
+```
+
+
 ### MiniMap
 
 ```
 GonvimMiniMap           - Toggle minimap window
+```
+
+
+### Transparent window
+
+put the following lines into `~/.goneovim/setting.toml`
+
+``` toml
+[Editor]
+# Transparent window alpha
+# Note: This setting also implicitly enables the Drawborder setting
+Transparent = 0.8
+```
+
+### Indent guide
+
+put the following lines into `~/.goneovim/setting.toml`
+
+``` toml
+[Editor]
+IndentGuide = true
+
+```
+
+### Independent font settings per window (alpha stage)
+
+Note: In the current version 0.4.0, if the window size is changed after applying independent font settings to a window, the screen UI is broken.
+
+```
+GonvimGridFont "Fira Code:h14"
 ```
 
 ### Remote Attachment
