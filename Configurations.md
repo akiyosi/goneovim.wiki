@@ -8,11 +8,11 @@
 * [Font](#font-and-line-spacing)
 * [Disable Gonvim UI](#disable-gonvim-ui)
 
-### Gonvim config
-Gonvim editor config file is following.
+### Goneovim configiguration
+Goneovim config file is the following.
 
 ```
-~/.gonvim/setting.toml
+~/.goneovim/setting.toml
 ```
 
 Setting in toml format as follows.
@@ -22,30 +22,31 @@ Setting in toml format as follows.
 Width = 800
 # Editor minimum height (>= 600)
 Height = 600
+# start fullscreen
+StartFullscreen = false
 # Editor font-family, font-size, linespace.
 FontFamily = "Monospace"
 FontSize = 14
 Linespace = 0
-# neovim extend feature
+# neovim extend UI feature
 ExtCmdline = false
-ExtWildmenu = true
 ExtPopupmenu = true
-ExtTabline  = true
+ExtTabline  = false
+ExtMessages = true
+# Drawing window border instead of vertcal split, statusline
+DrawBorder = true
 # Gonvim copy the yank text to clipboad
-Clipboard = false
-# Editor cursor blink
-CursorBlink = false
+Clipboard = true
 # Disable IME in Normal mode
 DisableImeInNormal = false
-# load vimscript after setting of g:gonvim_running=1
-GinitVim = '''
-  	set guifont=FuraCode\ Nerd\ Font\ Mono:h14
-'''
-# start fullscreen
-StartFullscreen = false
+# Transparent window alpha
+# Note: This setting also implicitly enables the Drawborder setting
+Transparent = 0.8
+# Draw indent guide
+IndentGuide = true
 
 [Statusline]
-Visible = true
+Visible = false
 # textLabel / icon / background / none
 ModeIndicatorType = "textLabel"
 # Color setting per vim-modes, if you want to change
@@ -69,33 +70,24 @@ Visible = true
 [ScrollBar]
 Visible = true
 
-[ActivityBar]
-Visible = true
-DropShadow = false
-
 [MiniMap]
 Visible = false
 
 [SideBar]
 Visible = false
 DropShadow = false
-Width = 300
+Width = 200
 AccentColor = "#5596ea"
 
 [Workspace]
-# name: directoryname
-# full: /path/to/directoryname
-# minimum: /p/t/directoryname
+# This setting sets the format of the path string of CWD in the sidebar.
+#  name: directoryname
+#  full: /path/to/directoryname
+#  minimum: /p/t/directoryname
 PathStyle = "minimum"
 # Restore session-information that was ended without being saved
 RestoreSession = false
 # File open command in gonvim file explorer
-FileExplorerOpenCmd = ":tabnew"
-
-
-[Dein]
-# toml file path for dein.vim
-TomlFile = '/root/.config/nvim/dein.toml'
 ```
 
 
@@ -141,23 +133,9 @@ GonvimMarkdown           - Toggle markdown preview window
 
 ### MiniMap
 
-This is a trial features at 0.3.0 and displays the contents of the buffer saved as a file.
-
 ```
 GonvimMiniMap           - Toggle minimap window
 ```
-
-### Dein.vim GUI
-
-This is a trial features at 0.3.0.
-Provide easy access to manage plugin in dein.vim.
-
-* Install [Shougo/dein.vim](https://github.com/Shougo/dein.vim).
-* Set up a toml file to `dein#load_toml` of dein.vim in `init.vim`
-* Set up setting.toml of Gonvim
-
-Note. This feature might destroy the toml file that is set to setting.toml. It is recommended to back up.
-
 
 ### Remote Attachment
 Gonvim supports remote attachment.
@@ -186,11 +164,12 @@ ginitvim = '''
 '''
 ```
 
-### Disable Gonvim UI
-
+### Disable explicitly of Gonvim UI
 To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.toml`.
 
 ```
+[editor]
+ginitvim = '''
   augroup GonvimAu
     autocmd!
   augroup end
@@ -203,7 +182,7 @@ To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.
   augroup GonvimAuMd
     autocmd!
   augroup end
-  augroup GonvimAuFileExplorer
+  augroup GonvimAuFilePath
     autocmd!
   augroup end
   augroup GonvimAuMinimap
@@ -212,4 +191,5 @@ To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.
   augroup GonvimAuScrollbar
     autocmd!
   augroup end
+'''
 ```

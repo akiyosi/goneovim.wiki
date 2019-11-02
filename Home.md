@@ -1,6 +1,5 @@
 ### Documentation
 
-* [Features](Features)
 * [Configurations](Configurations)
 * [FAQ](FAQ)
 
