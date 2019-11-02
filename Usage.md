@@ -163,7 +163,6 @@ put the following lines into `~/.goneovim/setting.toml`
 ``` toml
 [Editor]
 IndentGuide = true
-
 ```
 
 ### Independent font settings per window (alpha stage)
@@ -172,6 +171,16 @@ Note: In the current version 0.4.0, if the window size is changed after applying
 
 ```
 GonvimGridFont "Fira Code:h14"
+```
+
+### Desktop Notifications
+
+put the following lines into `~/.goneovim/setting.toml`
+
+``` toml
+[Editor]
+ExtMessages = true
+DesktopNotifications = true
 ```
 
 ### Remote Attachment
@@ -186,20 +195,9 @@ gonvim --server {host}:{port}
 ```
 
 Note:
-In the remote attachment, workspace, file-explorer, Dein GUI are not supported.
+In the remote attachment, workspaces feature are not supported.
 
 
-### Font and Line spacing
-
-To change font and line spacing, configure `set guifont=hoge:h13` and `set linespace=11` to the `ginitvim` key of the `editor` table in `setting.toml`.
-
-``` toml
-[editor]
-ginitvim = '''
-  set guifont=FuraCode\ Nerd\ Font\ Mono:h13
-  set linespace=11
-'''
-```
 
 ### Disable explicitly of Gonvim UI
 To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.toml`.
