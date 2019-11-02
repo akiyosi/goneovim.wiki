@@ -1,4 +1,4 @@
-* [Configiguration](#configurattion)
+* [Configuration](#configurattion)
 * [Workspace](#workspace)
 * [Fuzzy finder](#fuzzy-finder)
 * [Markdown Preview](#markdown-preview)
