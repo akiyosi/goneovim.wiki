@@ -1,6 +1,6 @@
 ### Documentation
 
-* [Configurations](Configurations)
+* [Usage](Usage)
 * [FAQ](FAQ)
 
 ### Contributing
