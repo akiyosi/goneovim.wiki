@@ -7,57 +7,70 @@
 * [Disable Gonvim UI](#disable-gonvim-ui)
 
 ### Configuration
-Goneovim config file is the following.
+GoNeovim’s config file is located at 
 
 ```
 ~/.goneovim/setting.toml
 ```
 
-Setting in toml format as follows.
+Example GoNeovim configuration, showing all possible options:
 
-``` toml
+```toml
+# ~/.goneovim/setting.toml
+
 [Editor]
-# Editor minimum width (>= 800)
+# Editor minimum window width (>= 800)
 Width = 800
-# Editor minimum height (>= 600)
+# Editor minimum window height (>= 600)
 Height = 600
-# start fullscreen
+
+# Start GoNeovim fullscreen
 StartFullscreen = false
-# Editor font-family, font-size, linespace.
+
+# Editor font-family, font-size, and linespace.
 FontFamily = "Monospace"
 FontSize = 14
 Linespace = 0
-# neovim extend UI feature
+
+# Neovim external UI features
 ExtCmdline = false
 ExtPopupmenu = true
 ExtTabline  = false
 ExtMessages = true
-# Drawing window border instead of vertcal split, statusline
+
+# Drawing window border instead of vertical split, statusline
 DrawBorder = true
-# Gonvim copy the yank text to clipboad
+
+# Copy yanked text to clipboard
 Clipboard = true
+
 # Disable IME in Normal mode
 DisableImeInNormal = false
+
 # Transparent window alpha
 # Note: This setting also implicitly enables the Drawborder setting
 Transparent = 0.8
+
 # Draw indent guide
 IndentGuide = true
 
 [Statusline]
 Visible = false
-# textLabel / icon / background / none
+
+# Options: “textLabel” / “icon” / “background” / “none”
 ModeIndicatorType = "textLabel"
-# Color setting per vim-modes, if you want to change
+
+# Optional setting colors per Neovim editing modes
 NormalModeColor = "#3cabeb"
 CommandModeColor = "#5285b8"
 InsertModeColor = "#2abcb4"
 ReplaceModeColor = "#ff8c0a"
 VisualModeColor = "#9932cc"
 TerminalModeColor = "#778899"
-# Statusline component
-# Left = [ "mode", "filepath", "filename" ]
-# Right = [ "message", "git", "filetype", "fileformat", "fileencoding", "curpos", "lint" ]
+
+# Statusline components
+Left = [ "mode", "filepath", "filename" ]
+Right = [ "message", "git", "filetype", "fileformat", "fileencoding", "curpos", "lint" ]
 
 
 [Tabline]
@@ -84,8 +97,10 @@ AccentColor = "#5596ea"
 #  full: /path/to/directoryname
 #  minimum: /p/t/directoryname
 PathStyle = "minimum"
-# Restore session-information that was ended without being saved
+
+# Restore session — information that was ended without being saved
 RestoreSession = false
+
 # File open command in gonvim file explorer
 ```
 
