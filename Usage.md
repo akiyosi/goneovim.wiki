@@ -6,7 +6,7 @@
 * [Remote Attachment](#remote-attachment)
 * [Disable Gonvim UI](#disable-gonvim-ui)
 
-### Configiguration
+### Configuration
 Goneovim config file is the following.
 
 ```
