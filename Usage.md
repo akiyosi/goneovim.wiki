@@ -24,10 +24,13 @@ Width = 800
 # Editor minimum window height (>= 600)
 Height = 600
 
-# Start GoNeovim fullscreen
+# Start maximized window
+StartMaximizedWindow = false
+
+# Start fullscreen
 StartFullscreen = false
 
-# Editor font-family, font-size, and linespace.
+# Editor external font-family, font-size, and linespace.
 FontFamily = "Monospace"
 FontSize = 14
 Linespace = 0
@@ -71,6 +74,24 @@ TerminalModeColor = "#778899"
 # Statusline components
 Left = [ "mode", "filepath", "filename" ]
 Right = [ "message", "git", "filetype", "fileformat", "fileencoding", "curpos", "lint" ]
+
+[Palette]
+Transparent = 0.8
+
+[Message]
+Transparent = 0.8
+
+[Popupmenu]
+# show detail column
+ShowDetail = true
+# total number to display item
+Total = 20
+# width of `menu` column
+MenuWidth = 400
+# width of `info` column
+InfoWidth = 1
+# width of `detail` column
+DetailWidth = 250
 
 
 [Tabline]
