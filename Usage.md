@@ -4,7 +4,7 @@
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
-* [Disable Gonvim UI](#disable-gonvim-ui)
+* [Disable Goneovim UI](#disable-goneovim-ui)
 
 ### Configuration
 GoNeovim’s config file is located at 
@@ -19,9 +19,9 @@ Example GoNeovim configuration, showing all possible options:
 # ~/.goneovim/setting.toml
 
 [Editor]
-# Editor minimum window width (>= 800)
+# Editor minimum window width (>= 400)
 Width = 800
-# Editor minimum window height (>= 600)
+# Editor minimum window height (>= 300)
 Height = 600
 
 # Start maximized window
@@ -31,31 +31,78 @@ StartMaximizedWindow = false
 StartFullscreen = false
 
 # Editor external font-family, font-size, and linespace.
+# This is the font and linespace settings of the graphical UI as an nvim front end. 
+# For example, linespace affects the margins of the external completion popup menu UI. 
+# Font settings in nvim are set with well-known options, such as `:set guifont = hoge:h10`, `:set linespace=4`.
 FontFamily = "Monospace"
 FontSize = 14
 Linespace = 0
 
 # Neovim external UI features
-ExtCmdline = false
-ExtPopupmenu = true
-ExtTabline  = false
-ExtMessages = true
+# The following is the default value of goneovim.
+# You can change the behavior of the GUI by changing the following boolean values.
+# If you prefer the traditional vim UI, set it to false for all. 
+# Also, `ExtMessages` is still experimental at this time and we don't recommend setting it to true if you want stability.
+ExtCmdline = true
+ExtPopupmenu = false
+ExtTabline = true
+ExtMessages = false
 
 # Drawing window border instead of vertical split, statusline
+# Draw borders on the GUI side instead of the vertical border and status line that nvim draws.
+# This option assumes that you use an external status line.
 DrawBorder = true
 
 # Copy yanked text to clipboard
 Clipboard = true
 
 # Disable IME in Normal mode
+# This option disables the input method editor(IME) in normal mode.
+# For example, it may be useful for East Asian users who use the input method editor.
 DisableImeInNormal = false
 
 # Transparent window alpha
 # Note: This setting also implicitly enables the Drawborder setting
+# This option makes the whole GUI window in semi-transparent.
 Transparent = 0.8
 
 # Draw indent guide
+# Enable this option to draw a simple indent guide. 
+# Indentation width is calculated based on the value of `tabstop` set in nvim.
 IndentGuide = true
+
+# Desktop Notifications
+# Enable desktop notification settings for nvim messages.
+# This option works only if `ExtMessages` is enabled.
+DesktopNotifications = false
+
+# Pattern that fills the diff background
+# Change the background pattern used for diff display.
+# This option allows you to use a visual effect pattern such as Dense, Diagonal Stripe instead of a regular solid pattern. 
+# The available patterns are all Qt brush styles. For more information, See: https://doc.qt.io/qt-5/qbrush.html#details
+# // -- diffpattern enum --
+# // SolidPattern             1
+# // Dense1Pattern            2
+# // Dense2Pattern            3
+# // Dense3Pattern            4
+# // Dense4Pattern            5
+# // Dense5Pattern            6
+# // Dense6Pattern            7
+# // Dense7Pattern            8
+# // HorPattern               9
+# // VerPattern               10
+# // CrossPattern             11
+# // BDiagPattern             12
+# // FDiagPattern             13
+# // DiagCrossPattern         14
+# // LinearGradientPattern    15
+# // RadialGradientPattern    16
+# // ConicalGradientPattern   17
+# // TexturePattern           24
+Diffdeletepattern = 12
+Diffchangepattern = 12
+Diffaddpattern = 1
+
 
 [Statusline]
 Visible = false
@@ -126,7 +173,6 @@ RestoreSession = false
 ```
 
 
-
 ### Workspace
 
 You can use the following commands to control workspace
@@ -159,6 +205,7 @@ GonvimFuzzyFiles   - For Files
 GonvimFuzzyBLines  - For Lines in the Current File
 GonvimFuzzyAg      - For runing FZF_AG ( searches current directory )
 GonvimFuzzyBuffers - For searching opened Buffers
+GonvimFuzzyResume  - Resume previous fuzzy search
 ```
 
 ### Markdown Preview
@@ -201,16 +248,15 @@ put the following lines into `~/.goneovim/setting.toml`
 IndentGuide = true
 ```
 
-### Independent font settings per window (alpha stage)
-
-Note: In the current version 0.4.0, if the window size is changed after applying independent font settings to a window, the screen UI is broken.
+### Independent font settings per window (experimental)
+This feature allows you to set the font for each window of nvim.
+Note: In the current version, if the window size is changed after applying independent font settings to a window, the screen UI is broken.
 
 ```
 GonvimGridFont "Fira Code:h14"
 ```
 
 ### Desktop Notifications
-
 put the following lines into `~/.goneovim/setting.toml`
 
 ``` toml
@@ -235,8 +281,8 @@ In the remote attachment, workspaces feature are not supported.
 
 
 
-### Disable explicitly of Gonvim UI
-To disable all gonvim UI, add the following vimscript to `ginitvim` of `setting.toml`.
+### Disable explicitly of Goneovim UI
+To disable all goneovim UI, add the following vimscript to `ginitvim` of `setting.toml`.
 
 ```
 [editor]
