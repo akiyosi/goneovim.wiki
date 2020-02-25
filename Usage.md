@@ -1,3 +1,4 @@
+* [Command line I/F](#command-line-if)
 * [Configuration](#configurattion)
 * [Workspace](#workspace)
 * [Fuzzy finder](#fuzzy-finder)
@@ -5,6 +6,25 @@
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
 * [Disable Goneovim UI](#disable-goneovim-ui)
+
+### Command line I/F
+
+All options are below. All missing options are treated as bare nvim options. That is, `goneovim -u NONE` is effective.
+
+```
+Usage:
+  goneovim [OPTIONS]
+
+Application Options:
+      --fullscreen  Open the window in fullscreen on startup
+      --maximized   Maximize the window on startup
+      --geometry=   Initial window geomtry [e.g. 800x600]
+      --server=     Remote session address
+      --nvim=       Excutable nvim path to attach
+
+Help Options:
+  -h, --help        Show this help message
+```
 
 ### Configuration
 GoNeovim’s config file is located at 
