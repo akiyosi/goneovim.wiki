@@ -228,7 +228,7 @@ DropShadow = false
 Width = 200
 
 ## Specify the color to use when selecting items in the sidebar or palette in hexadecimal format
-AccentColor string
+AccentColor = "#5596ea"
 
 [Workspace]
 ## This setting sets the format of the path string of CWD in the sidebar.
