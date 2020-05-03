@@ -74,7 +74,7 @@ ExtMessages  = false
 
 ## The input method editor will be automatically disabled when the mode is changed to normal mode.
 ## It may be useful for users who use the input method editor (e.g. East Asian People).
-DisableImeInNormal       bool
+DisableImeInNormal = false
 
 ## You can write a vimscript to be executed after goneovim starts,
 ## for example to disable the vimscript that Goneovim has embedded internally.
