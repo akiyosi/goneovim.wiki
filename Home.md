@@ -5,4 +5,4 @@
 
 ### Contributing
 
-* [Development](Development) - How to build & debug Gonvim
+* [Development](Development) - How to build & debug GoNeovim
