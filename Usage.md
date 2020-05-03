@@ -52,11 +52,11 @@ Height = 600
 # FontSize = 14
 # Linespace = 6
 
-# Neovim external UI features
-# The following is the default value of goneovim.
-# You can change the behavior of the GUI by changing the following boolean values.
-# If you prefer the traditional Vim UI, set it to false for all. 
-# Also, `ExtMessages` is still experimental at this time and we don't recommend setting it to true if you want stability.
+## Neovim external UI features
+## The following is the default value of goneovim.
+## You can change the behavior of the GUI by changing the following boolean values.
+## If you prefer the traditional Vim UI, set it to false for all. 
+## Also, `ExtMessages` is still experimental at this time and we don't recommend setting it to true if you want stability.
 ExtCmdline   = true
 ExtPopupmenu = false
 ExtTabline   = true
