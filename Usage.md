@@ -130,8 +130,8 @@ IndentGuide = true
 # // ConicalGradientPattern   17
 # // TexturePattern           24
 DiffAddPattern    = 1
-DiffDeletePattern = 12
-DiffChangePattern = 12
+DiffDeletePattern = 1
+DiffChangePattern = 1
 
 # Display the effect when clicked
 ClickEffect = false
