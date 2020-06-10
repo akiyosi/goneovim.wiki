@@ -148,7 +148,7 @@ Transparent = 1.0
 ## Specifies the opacity of the message window.
 Transparent = 1.0
 
-## The statusline configuration below relates to the display of Goenovim's own external status lines.
+## The statusline configuration below relates to the display of Goneovim's own external status lines.
 ## If you want to use neovim's status line plugin, you should disable its display. 
 [Statusline]
 ## Whether or not to display the external status line
