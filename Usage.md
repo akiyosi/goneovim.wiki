@@ -9,7 +9,7 @@
 
 ### Command line I/F
 
-All options are below. All missing options are treated as bare nvim options. That is, `goneovim -u NONE` is effective.
+All options are the following. All missing options are treated as bare nvim options. That is, `goneovim -u NONE` is effective.
 
 ```
 Usage:
@@ -39,6 +39,9 @@ Example GoNeovim configuration, showing all possible options:
 # ~/.goneovim/setting.toml
 
 [Editor]
+## If it is set to true, applications will be launched in a borderless window, except for Linux.
+## The default value is false.
+# BorderlessWindow = false
 ## Editor minimum window width (>= 400)
 Width = 800
 ## Editor minimum window height (>= 300)
@@ -65,6 +68,9 @@ ExtMessages  = false
 ## Copy yanked text to clipboard
 # Clipboard = false
 
+## This is the equivalent of the macmeta configuration in MacVim
+Macmeta = true
+
 ## Goneovim has a cached rendering feature enabled to speed up the process.
 ## If you want to disable it, set it to false
 # CachedDrawing = true
@@ -89,11 +95,16 @@ DisableImeInNormal = false
 ## This setting also implicitly enables the Drawborder setting
 Transparent = 1.0
 
-## Draw borders on the GUI side instead of the vertical border and status line that nvim draws.
-DrawBorder = false
+## Draw window separator on the GUI side instead of the vertical border and status line that nvim draws.
+DrawWindowSeparator = false
+WindowSeparatorTheme = "dark"
+# WindowSeparatorColor = "#2222ff"
+WindowSeparatorGradient = true
+
 
 ## Draw built-in indent guide
 IndentGuide = true
+# IndentGuideIgnoreFtList = ["md"]
 
 ## Draw border on a float window
 # DrawBorderForFloatWindow = false
