@@ -184,6 +184,7 @@ Visible = false
 [Tabline]
 ## Whether or not to display the external tabline
 Visible = true
+# ShowIcon = false
 
 [Popupmenu]
 ## neovim's popupmenu is made up of word, menu and info parts.
