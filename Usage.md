@@ -29,15 +29,21 @@ Help Options:
 ### Configuration
 GoNeovim’s config file is located at 
 
-```
-~/.goneovim/setting.toml
-```
+* On MacOS or Linux
+
+    ```
+    ~/.config/goneovim/setting.toml
+    ```
+
+* On Windows
+
+    ```
+    ~/.goneovim/setting.toml
+    ```
 
 Example GoNeovim configuration, showing all possible options:
 
 ```toml
-# ~/.goneovim/setting.toml
-
 [Editor]
 ## If it is set to true, applications will be launched in a borderless window, except for Linux.
 ## The default value is false.
@@ -213,6 +219,11 @@ DetailWidth = 250
 ## Specifies whether the external linter tooltip should be displayed or not.
 Visible = true
 
+
+[Markdown]
+# Setting `Disable` to `true` disables the markdown preview feature completely.
+# Disable = false
+
 [MiniMap]
 ## To view the minimap, launch an additional nvim instance;
 ## setting Disable to true will not launch this additional nvim instance
@@ -316,7 +327,7 @@ GonvimMiniMap           - Toggle minimap window
 
 ### Transparent window
 
-put the following lines into `~/.goneovim/setting.toml`
+put the following lines into `setting.toml`
 
 ``` toml
 [Editor]
@@ -327,7 +338,7 @@ Transparent = 0.8
 
 ### Indent guide
 
-put the following lines into `~/.goneovim/setting.toml`
+put the following lines into `setting.toml`
 
 ``` toml
 [Editor]
@@ -343,7 +354,7 @@ GonvimGridFont "Fira Code:h14"
 ```
 
 ### Desktop Notifications
-put the following lines into `~/.goneovim/setting.toml`
+put the following lines into `setting.toml`
 
 ``` toml
 [Editor]
