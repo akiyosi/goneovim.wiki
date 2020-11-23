@@ -18,9 +18,10 @@ Usage:
 Application Options:
       --fullscreen  Open the window in fullscreen on startup
       --maximized   Maximize the window on startup
-      --geometry=   Initial window geomtry [e.g. 800x600]
-      --server=     Remote session address
-      --nvim=       Excutable nvim path to attach
+      --geometry=   Initial window geomtry [e.g. --geometry=800x600]
+      --server=     Remote session address [e.g. --server=host:3456]
+      --ssh=        Attaching to a remote nvim via ssh [e.g. --ssh=user@host]
+      --nvim=       Excutable nvim path to attach [e.g. --nvim=/path/to/nvim]
 
 Help Options:
   -h, --help        Show this help message
