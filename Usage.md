@@ -1,6 +1,7 @@
 * [Command line I/F](#command-line-if)
 * [Configuration](#configurattion)
 * [Workspace](#workspace)
+* {Smooth Scroll](#smooth-scroll)
 * [Fuzzy finder](#fuzzy-finder)
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
