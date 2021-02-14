@@ -321,8 +321,11 @@ GonvimWorkspaceSwitch n  -  Switch to workspace n
 ```
 
 ### Smooth scroll
+
+```
 [Editor]
 SmoothScroll = true
+```
 
 ### Fuzzy finder
 
