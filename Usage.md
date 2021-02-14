@@ -1,7 +1,7 @@
 * [Command line I/F](#command-line-if)
 * [Configuration](#configurattion)
 * [Workspace](#workspace)
-* [Smooth Scroll](#smooth-scroll)
+* [Smooth scroll](#smooth-scroll)
 * [Fuzzy finder](#fuzzy-finder)
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
@@ -320,7 +320,7 @@ GonvimWorkspacePrevious  -  Switch to the previous workspace
 GonvimWorkspaceSwitch n  -  Switch to workspace n
 ```
 
-### Smooth croll
+### Smooth scroll
 [Editor]
 SmoothScroll = true
 
