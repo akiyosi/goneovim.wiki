@@ -20,8 +20,9 @@ Application Options:
       --maximized   Maximize the window on startup
       --geometry=   Initial window geomtry [e.g. --geometry=800x600]
       --server=     Remote session address [e.g. --server=host:3456]
-      --ssh=        Attaching to a remote nvim via ssh [e.g. --ssh=user@host]
+      --ssh=        Attaching to a remote nvim via ssh. Default port is 22. [e.g. --ssh=user@host:port]
       --nvim=       Excutable nvim path to attach [e.g. --nvim=/path/to/nvim]
+      --debug=      Run debug mode with debug.log(default) file [e.g. --debug=/path/to/my-debug.log]
 
 Help Options:
   -h, --help        Show this help message
