@@ -319,6 +319,10 @@ GonvimWorkspacePrevious  -  Switch to the previous workspace
 GonvimWorkspaceSwitch n  -  Switch to workspace n
 ```
 
+### Smooth croll
+[Editor]
+SmoothScroll = true
+
 ### Fuzzy finder
 
 To set up fuzzy finder :
@@ -425,22 +429,25 @@ ginitvim = '''
   augroup GonvimAu
     autocmd!
   augroup end
-  augroup GonvimAuStatusline
+  augroup GonvimAuWorkspace
     autocmd!
   augroup end
-  augroup GonvimAuLint
+  augroup GonvimAuFilepath
     autocmd!
   augroup end
   augroup GonvimAuMd
-    autocmd!
-  augroup end
-  augroup GonvimAuFilePath
     autocmd!
   augroup end
   augroup GonvimAuMinimap
     autocmd!
   augroup end
   augroup GonvimAuScrollbar
+    autocmd!
+  augroup end
+  augroup GonvimAuClipboard
+    autocmd!
+  augroup end
+  augroup GonvimAuStatusline
     autocmd!
   augroup end
 '''
