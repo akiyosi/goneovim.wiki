@@ -126,6 +126,7 @@ Example GoNeovim configuration, showing all possible options:
 ## Enabling this setting will have a slight impact on performance.
 # IndentGuide = false
 # IndentGuideIgnoreFtList = ["md"]
+# OptionsToUseGuideWidth = "tabstop"
 
 ## Animates the scrolling behavior of Neovim when the scroll command is entered.
 # SmoothScroll = false
