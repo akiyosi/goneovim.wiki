@@ -1,3 +1,8 @@
+## If you cannot open on macOS
+
+Make sure to use the latest github actions build.
+You may have to `chmod +x /Applications/gonevim.app/Contents/macOS/gonevim`.
+
 ## How to set an application icon in linux
 
 Modify `Exec` and `Icon` in the `goneovim.desktop` file, and register on the desktop or the dock.
