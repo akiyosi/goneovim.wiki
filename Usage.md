@@ -50,7 +50,7 @@ Example GoNeovim configuration, showing all possible options:
 ## Goneovim settings.toml
 ## All of the following commented configuration items have default values.
 
-# [Editor]
+[Editor]
 ## Makes the application window frameless.
 # BorderlessWindow = false
 
@@ -182,7 +182,7 @@ Example GoNeovim configuration, showing all possible options:
 
 
 ## The palette is used as an input UI for externalized command lines and the Fuzzy-Finder feature built into Goneovim.
-# [Palette]
+[Palette]
 ## Specifies the proportion of the command line palette to the height of the entire window.
 # AreaRatio = 0.5
 ## Specifies the number of items to be displayed in the command line palette.
@@ -192,7 +192,7 @@ Example GoNeovim configuration, showing all possible options:
 
 
 ## Configure externalized message UI.
-# [Message]
+[Message]
 ## Specifies the opacity of the message window.
 # Transparent = 1.0
 
@@ -220,14 +220,14 @@ Example GoNeovim configuration, showing all possible options:
 
 
 ## Configure externalized tabline UI.
-# [Tabline]
+[Tabline]
 ## Whether or not to display the external tabline
 # Visible = true
 # ShowIcon = true
 
 
 ## Configure externalized popupmenu UI.
-# [Popupmenu]
+[Popupmenu]
 ## neovim's popupmenu is made up of word, menu and info parts.
 ## Each of these parts will display the following information.
 ##   word:   the text that will be inserted, mandatory
@@ -253,12 +253,12 @@ Example GoNeovim configuration, showing all possible options:
 # ShowDigit = true
 
 
-# [ScrollBar]
+[ScrollBar]
 ## Specifies whether to show the external scrollbar or not.
 # Visible = false
 
 
-# [MiniMap]
+[MiniMap]
 ## To view the minimap, launch an additional nvim instance;
 ## setting Disable to true will not launch this additional nvim instance
 ## and will completely disable the minimap feature.
@@ -272,14 +272,14 @@ Example GoNeovim configuration, showing all possible options:
 
 
 ## Configure the markdown preview feature
-# [Markdown]
+[Markdown]
 # Disable = false
 
 ## Specifying code highlighting styles
 # CodeHlStyle = "github"
 
 
-# [SideBar]
+[SideBar]
 ## Specifies whether to show the external sidebar or not.
 # Visible = false
 
@@ -293,12 +293,12 @@ Example GoNeovim configuration, showing all possible options:
 # AccentColor = "#5596ea"
 
 
-# [FileExplore]
+[FileExplore]
 ## Specify the maximum number of items to be displayed in the file explorer.
 # MaxDisplayItems = 30
 
 
-# [Workspace]
+[Workspace]
 ## This setting sets the format of the path string of CWD in the sidebar.
 ##  name: directoryname
 ##  full: /path/to/directoryname
