@@ -6,4 +6,4 @@
 
 ### Contributing
 
-* [Development](Development) - How to build & debug GoNeovim
+* [Development](https://github.com/akiyosi/goneovim/blob/master/Development.md) - How to build & debug GoNeovim
