@@ -1,12 +1,12 @@
 * [Command line I/F](#command-line-if)
-* [Configuration](#configurattion)
+* [Configuration](#configuration)
 * [Workspace](#workspace)
 * [Smooth scroll](#smooth-scroll)
 * [Fuzzy finder](#fuzzy-finder)
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
-* [Disable Goneovim UI](#disable-goneovim-ui)
+* [Disable Goneovim UI](#disable-explicitly-of-goneovim-ui)
 
 ### Command line I/F
 
