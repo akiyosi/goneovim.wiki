@@ -35,7 +35,7 @@ GoNeovim’s config file is located at
 * On MacOS or Linux
 
     ```
-    ~/.config/goneovim/settings.toml
+    ~/.config/goneovim/setting.toml
     ```
 
 * On Windows
@@ -47,7 +47,7 @@ GoNeovim’s config file is located at
 Example GoNeovim configuration, showing all possible options:
 
 ```toml
-## Goneovim settings.toml
+## Goneovim setting.toml
 ## All of the following commented configuration items have default values.
 
 [Editor]
