@@ -35,19 +35,19 @@ GoNeovim’s config file is located at
 * On MacOS or Linux
 
     ```
-    ~/.config/goneovim/setting.toml
+    ~/.config/goneovim/settings.toml
     ```
 
 * On Windows
 
     ```
-    ~/.goneovim/setting.toml
+    ~/.goneovim/settings.toml
     ```
 
 Example GoNeovim configuration, showing all possible options:
 
 ```toml
-## Goneovim setting.toml
+## Goneovim settings.toml
 ## All of the following commented configuration items have default values.
 
 [Editor]
@@ -374,7 +374,7 @@ GonvimMiniMap           - Toggle minimap window
 
 ### Transparent window
 
-put the following lines into `setting.toml`
+put the following lines into `settings.toml`
 
 ``` toml
 [Editor]
@@ -385,7 +385,7 @@ Transparent = 0.8
 
 ### Indent guide
 
-put the following lines into `setting.toml`
+put the following lines into `settings.toml`
 
 ``` toml
 [Editor]
@@ -401,7 +401,7 @@ GonvimGridFont "Fira Code:h14"
 ```
 
 ### Desktop Notifications
-put the following lines into `setting.toml`
+put the following lines into `settings.toml`
 
 ``` toml
 [Editor]
@@ -422,38 +422,3 @@ gonvim --server {host}:{port}
 
 Note:
 In the remote attachment, workspaces feature are not supported.
-
-
-
-### Disable explicitly of Goneovim UI
-To disable all goneovim UI, add the following vimscript to `ginitvim` of `setting.toml`.
-
-```
-[editor]
-ginitvim = '''
-  augroup GonvimAu
-    autocmd!
-  augroup end
-  augroup GonvimAuWorkspace
-    autocmd!
-  augroup end
-  augroup GonvimAuFilepath
-    autocmd!
-  augroup end
-  augroup GonvimAuMd
-    autocmd!
-  augroup end
-  augroup GonvimAuMinimap
-    autocmd!
-  augroup end
-  augroup GonvimAuScrollbar
-    autocmd!
-  augroup end
-  augroup GonvimAuClipboard
-    autocmd!
-  augroup end
-  augroup GonvimAuStatusline
-    autocmd!
-  augroup end
-'''
-```
