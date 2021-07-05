@@ -329,6 +329,10 @@ SmoothScroll = true
 
 ### Fuzzy finder
 
+*NOTE:*
+
+This feature has not been maintained for a long time, and there are some outstanding issues. For this reason, I do not recommend using this feature. I would recommend using other great neovim plugins for the fuzzy finder feature.
+
 To set up fuzzy finder :
 
 * Install [akiyosi/gonvim-fuzzy](https://github.com/akiyosi/gonvim-fuzzy).
