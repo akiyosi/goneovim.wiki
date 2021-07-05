@@ -6,7 +6,6 @@
 * [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
-* [Disable Goneovim UI](#disable-explicitly-of-goneovim-ui)
 
 ### Command line I/F
 
