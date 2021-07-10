@@ -60,6 +60,15 @@ Example GoNeovim configuration, showing all possible options:
 ## Create a small margin on the left and right sides of the application window.
 # Gap = 2
 
+## Specifies the command used to open the file in an external file explorer, etc. The default is ":e".
+# FileOpenCmd = ":e"
+
+## Reverses the direction of scrolling with the mouse wheel.
+# ReversingScrollDirection = false
+
+## Specifies the amount of scrolling by the mouse wheel. The default value is 1.
+# LineToScroll = 1
+
 ## This option makes the whole GUI window in semi-transparent.
 ## This setting also implicitly enables the Drawborder setting
 # Transparent = 1.0
@@ -178,6 +187,16 @@ Example GoNeovim configuration, showing all possible options:
 ##  let g:hoge = 'fuga'
 ## '''
 # Ginitvim = ""
+
+
+[Cursor]
+## Specifies whether the smooth cursor feature is enabled or disabled by a boolean value.
+# SmoothMove = false
+
+## Specifies the duration of the animation at the smooth cursor. Default is 55ms.
+## Note that Goneovim uses the specified value as a base value and makes slight adjustments depending on the distance.
+# Duration = ５５
+
 
 
 ## The palette is used as an input UI for externalized command lines and the Fuzzy-Finder feature built into Goneovim.
