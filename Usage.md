@@ -283,7 +283,7 @@ Example GoNeovim configuration, showing all possible options:
 # Disable = false
 
 ## Specifies whether to show the minimap or not.
-# Visible = true
+# Visible = false
 
 ## Specifies the width of the minimap.
 # Width = 100
