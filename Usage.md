@@ -145,7 +145,7 @@ Example GoNeovim configuration, showing all possible options:
 # DrawBorderForFloatWindow = false
 
 ## Draw shadow under a float window
-# DrawShadowForFloatWindow = true
+# DrawShadowForFloatWindow = false
 
 ## Enable desktop notification settings for nvim messages.
 ## This option works only if `ExtMessages` is enabled.
