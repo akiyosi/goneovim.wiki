@@ -1,3 +1,32 @@
+## Which settings are impacting performance?
+
+If you change the following settings from the default values, there will be some impact on performance. Of course, the default values will give you better performance.
+
+```
+[Editor]
+BorderlessWindow = true   # default is false
+Transparent = 0.8  # default is 1.0
+CachedDrawing = false  # default is true
+IndentGuide = true  # default is true, also you can change the setting with GonvimIndentGuide command.
+DrawBorderForFloatWindow = true  # default is false
+DrawShadowForFloatWindow = true  # default is false
+
+[Cursor]
+SmoothMove = true  # default is false, also you can change the setting with GonvimSmoothCursor command
+
+[Statusline]
+Visible = true  # default is false
+
+[ScrollBar]
+Visible = true  # default is false
+
+[Minimap]
+Visible = true  # default is false
+
+[SideBar]
+DropShadow = true  # default is false
+```
+
 ## If you cannot open on macOS
 
 Make sure to use the latest github actions build.
