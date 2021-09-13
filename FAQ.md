@@ -1,3 +1,14 @@
+## How can I create an external float window?
+The easiest way to do this is to input `<C-W>ge` in normal mode while the window is split.
+Or, it can be created using the `nvim_open_win` API. It is also possible to externalize or unexternalize an existing float window with the `nvim_win_set_config` API.
+
+e.g.
+    
+  ```
+  :call nvim_open_win(bufnr('%'), v:true, { 'external': v:true, 'width': 50, 'height': 20 })
+  :call nvim_win_set_config(0, {'external': v:false, 'width':50, 'height':10})
+  ```
+
 ## Which settings are impacting performance?
 
 If you change the following settings from the default values, there will be some impact on performance. Of course, the default values will give you better performance.
