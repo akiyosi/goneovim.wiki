@@ -42,7 +42,7 @@ DropShadow = true  # default is false
 
 Make sure to use the latest github actions build.
 
-You may have to `chmod +x /Applications/gonevim.app/Contents/macOS/goneovim`.
+You may have to `chmod +x /Applications/goneovim.app/Contents/macOS/goneovim`.
 
 ## How to set an application icon in linux
 
