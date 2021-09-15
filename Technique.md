@@ -4,6 +4,14 @@
 
   https://github.com/mhinz/neovim-remote
 
+For example, if you are running a terminal inside goneovim, the `nvr` command will allow you to open files on the goneovim side.
+
+```
+nvr /foo/baa/buzz  # then, goneovim open the file /foo/bar/buzz
+```
+
+This is because the `nvim` process, which is embedded internally by goneovim, sets an environment variable called `$NVIM_LISTEN_ADDRESS`. nvr provides remote functionality using `$NVIM_LISTEN_ADDRESS` by default.
+
 The following steps allow goneovim to be controlled by nvr as well.
 
 ``` bash
