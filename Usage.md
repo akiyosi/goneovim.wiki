@@ -118,7 +118,7 @@ Example GoNeovim configuration, showing all possible options:
 # Clipboard = true
 
 ## This setting is equivalent to Macmeta in MacVim.
-# Macmeta = true
+# Macmeta = false
 
 ## The input method editor will be automatically disabled when the mode is changed to normal mode.
 ## It may be useful for users who use the input method editor (e.g. East Asian users).
