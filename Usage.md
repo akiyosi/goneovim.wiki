@@ -3,7 +3,6 @@
 * [Workspace](#workspace)
 * [Smooth scroll](#smooth-scroll)
 * [Fuzzy finder](#fuzzy-finder)
-* [Markdown Preview](#markdown-preview)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
 
@@ -288,11 +287,6 @@ Example GoNeovim configuration, showing all possible options:
 ## Specifies the width of the minimap.
 # Width = 100
 
-
-## Configure the markdown preview feature
-[Markdown]
-# Disable = false
-
 ## Specifying code highlighting styles
 # CodeHlStyle = "github"
 
@@ -374,11 +368,6 @@ GonvimFuzzyBuffers - For searching opened Buffers
 GonvimFuzzyResume  - Resume previous fuzzy search
 ```
 
-### Markdown Preview
-
-```
-GonvimMarkdown           - Toggle markdown preview window
-```
 
 ## External file explorer
 
