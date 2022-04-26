@@ -1,3 +1,5 @@
+NOTE: This page is becoming less maintained and contains information that is not up-to-date. Please refer to help `:h goneovim` as well.
+
 * [Command line I/F](#command-line-if)
 * [Configuration](#configuration)
 * [Workspace](#workspace)
