@@ -38,13 +38,8 @@ Visible = true  # default is false
 DropShadow = true  # default is false
 ```
 
-## If you cannot open on macOS
 
-Make sure to use the latest github actions build.
-
-You may have to `chmod +x /Applications/goneovim.app/Contents/macOS/goneovim`.
-
-## How to set an application icon in linux
+## How to set an application icon in linux?
 
 Modify `Exec` and `Icon` in the `goneovim.desktop` file, and register on the desktop or the dock.
 
