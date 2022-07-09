@@ -2,7 +2,6 @@
 
 * [Usage](Usage)
 * [Tips](Tips)
-* [Technique](Technique)
 * [FAQ](FAQ)
 
 ### Contributing
