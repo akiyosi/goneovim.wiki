@@ -58,11 +58,11 @@ Example GoNeovim configuration, showing all possible options:
 # Width = 800
 ## Editor minimum window height (>= 300)
 # Height = 600
-## Create a small margin on the left and right sides of the application window.
-# Gap = 2
-
-## Specifies the command used to open the file in an external file explorer, etc. The default is ":e".
-# FileOpenCmd = ":e"
+## Margin adds a margin between the window and the drawn content.
+## This value is 0 by default for Linux and 2 by default for MacOS and Windows.
+# Margin = 0
+## Gap create a gap on the left and right sides of the application window.
+# Gap = 0
 
 ## Reverses the direction of scrolling with the mouse wheel.
 # ReversingScrollDirection = false
@@ -76,13 +76,21 @@ Example GoNeovim configuration, showing all possible options:
 
 ## Launch goneovim with full screen window size.
 # StartFullscreen = false
+## Launch goneovim with maximized window size.
+# StartMaximizedWindow = false
 
-## Editor external font-family, font-size, and linespace.
-## This is the font and linespace settings of the graphical UI as an nvim front end.
-## For example, linespace affects the margins of the external completion popup menu UI.
-## Note that the linespace setting must be the same on the Neovim side. The reason for this
-## is that the default value on the Neovim side is 0, which will be overwritten by the Neovim setting.
-## Of course, these settings can also be changed by setting the guifont and linespace on the Neovim side.
+## Enabling WindowGeometryBasedOnFontmetrics sets the minimum unit of window geometry change 
+## to the width and height values specified by font metrics.
+## When enabled, maximization with the GonvimMaximize command may not work well due to 
+## the combination of screen size and font metrics.
+# WindowGeometryBasedOnFontmetrics = false
+
+## Enable the ability to remember the last window geometry that was displayed
+## and restore it at the next startup.
+RestoreWindowGeometry = false
+
+## Editor external font-family, font-siz.
+## This is the font settings of the graphical UI as an nvim front end.
 ## Fontfamily is
 ## In MacOS, 
 # FontFamily = "Monaco"
@@ -92,8 +100,8 @@ Example GoNeovim configuration, showing all possible options:
 # FontFamily = "Windows"
 ## Fontsize is
 # FontSize = 12
-## linespace is
-# Linespace = 6
+## letterspace is
+# Letterspace = 0
 
 ## Neovim external UI features
 ## The following is the default value of goneovim.
@@ -123,7 +131,18 @@ Example GoNeovim configuration, showing all possible options:
 
 ## The input method editor will be automatically disabled when the mode is changed to normal mode.
 ## It may be useful for users who use the input method editor (e.g. East Asian users).
-## DisableImeInNormal = false
+## This option is depricated. Use `ModeEnablingIME`
+# DisableImeInNormal = false
+
+## This option specifies a list of modes in which the IME is to be enabled, and goneovim will enable
+## the IME only in those modes.
+## It may be useful for users who use the input method editor (e.g. East Asian users).
+## e.g. 
+## ModeEnablingIME = ["insert", "cmdline_normal"]
+## The available mode strings:
+##   "normal", "insert", "replace", "visual", "visual_select",
+##    "cmdline_normal", "cmdline_insert", "cmdline_replace", etc.
+# ModeEnablingIME = []
 
 ## Draw borders on the GUI side instead of the vertical border and status line that nvim draws.
 # DrawWindowSeparator = false
@@ -139,6 +158,8 @@ Example GoNeovim configuration, showing all possible options:
 
 ## Animates the scrolling behavior of Neovim when the scroll command is entered.
 # SmoothScroll = false
+## Specifies the speed of animation in smooth scrolling.
+# SmoothScrollDuration = 300
 ## Disables horizontal scrolling for smooth scrolling with the touchpad.
 # DisableHorizontalScroll = true
 
@@ -152,8 +173,15 @@ Example GoNeovim configuration, showing all possible options:
 ## This option works only if `ExtMessages` is enabled.
 # DesktopNotifications = false
 
+## Controls whether mouse events in Neovim are ignored when
+## an application window is clicked while the application window is inactive.
+# IgnoreFirstMouseClickWhenAppInactivated = false
+
 # Display the effect when clicked
 # ClickEffect = false
+
+## Specifies the command used to open the file in an external file explorer, etc. The default is ":e".
+# FileOpenCmd = ":e"
 
 # Pattern that fills the diff background
 # Change the background pattern used for diff display.
@@ -182,6 +210,12 @@ Example GoNeovim configuration, showing all possible options:
 # DiffDeletePattern = 1
 # DiffChangePattern = 1
 
+## Extra Dock menu option in MacOS
+## You can add a menu with your own command options 
+# [Editor.DockmenuActions]
+# hoge = "-u NONE"
+# fuga = "-u NORC"
+
 ## You can write a vimscript to be executed after goneovim starts,
 ## for example to disable the vimscript that Goneovim has embedded internally.
 ## GinitVim = '''
@@ -196,8 +230,7 @@ Example GoNeovim configuration, showing all possible options:
 
 ## Specifies the duration of the animation at the smooth cursor. Default is 55ms.
 ## Note that Goneovim uses the specified value as a base value and makes slight adjustments depending on the distance.
-# Duration = ５５
-
+# Duration = 55
 
 
 ## The palette is used as an input UI for externalized command lines and the Fuzzy-Finder feature built into Goneovim.
@@ -288,6 +321,11 @@ Example GoNeovim configuration, showing all possible options:
 
 ## Specifies the width of the minimap.
 # Width = 100
+
+
+## Configure the markdown preview feature
+[Markdown]
+# Disable = false
 
 ## Specifying code highlighting styles
 # CodeHlStyle = "github"
