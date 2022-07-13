@@ -18,8 +18,10 @@ cmap <special> <D-s> <C-C><D-s>
 omap <special> <D-s> <Esc><D-s>
 ```
 
-Also, if you want to change the font size using the <kbd><kbd>Cmd</kbd>+<kbd>+</kbd></kbd> or <kbd><kbd>Cmd</kbd>+<kbd>-</kbd></kbd> key, you can do so using vimscript or lua. The following is an example of lua configuration. 
+Also, if you want to change the font size using the <kbd><kbd>Cmd</kbd>+<kbd>+</kbd></kbd> or <kbd><kbd>Cmd</kbd>+<kbd>-</kbd></kbd> key, you can do so using vimscript or lua. The following is an example of lua configuration.
 Note that the actual keys to be mapped depend on the keyboard language settings and layout. For example, `<D-;>` or `<D-=>` may be useful as a combination of <kbd>Cmd</kbd> and <kbd>+</kbd> key.
+
+The following script allows you to change the fontsize without changing the window size:
 
 ``` lua
 vim.keymap.set("n", "<D-+>", [[:lua guifontscale(1)<CR>]], { noremap = true })
@@ -58,6 +60,21 @@ function guifontscale(n)
     vim.cmd(setcmd)
 end
 ```
+
+If you also want the window size to change, so that the proportions between font size and window dimensions stays the same, use the following function along with the `fontscale` function above, and rename the function calls to `guifontwinscale` in the keymapping lines above.  (This is what MacVim does by default in response to <kbd><kbd>Cmd</kbd>+<kbd>-</kbd></kbd> and <kbd><kbd>Cmd</kbd>+<kbd>=</kbd></kbd> or <kbd><kbd>Cmd</kbd>+<kbd>+</kbd></kbd>.)
+
+```lua
+function guifontwinscale(n)
+    local lines = vim.api.nvim_get_option('lines')
+    local columns = vim.api.nvim_get_option('columns')
+
+    guifontscale(n)
+
+    vim.cmd('sleep 10m')
+    vim.cmd('winsize ' .. columns .. ' ' .. lines)
+end
+```
+
 
 ## Integration with `nvr`
 
