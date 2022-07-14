@@ -51,6 +51,7 @@ function guifontscale(n)
 
 	    buildnewgf = buildnewgf .. "h" .. fweight .. ":"
 	else
+	    v = string.gsub(v, " ", "_")
 	    buildnewgf = buildnewgf ..  v .. ":"
 
 	end
