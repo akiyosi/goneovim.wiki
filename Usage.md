@@ -4,7 +4,6 @@ NOTE: This page is becoming less maintained and contains information that is not
 * [Configuration](#configuration)
 * [Workspace](#workspace)
 * [Smooth scroll](#smooth-scroll)
-* [Fuzzy finder](#fuzzy-finder)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
 
@@ -379,35 +378,6 @@ GonvimWorkspaceSwitch n  -  Switch to workspace n
 [Editor]
 SmoothScroll = true
 ```
-
-### Fuzzy finder
-
-*NOTE:*
-
-This feature has not been maintained for a long time, and there are some outstanding issues. For this reason, I do not recommend using this feature. I would recommend using other great neovim plugins for the fuzzy finder feature.
-
-To set up fuzzy finder :
-
-* Install [akiyosi/gonvim-fuzzy](https://github.com/akiyosi/gonvim-fuzzy).
-
-Add any these in your `init.vim` file based on your plugin manager.
-
-```vim
-Plug 'akiyosi/gonvim-fuzzy'       " Vim plug
-Neobundle 'akiyosi/gonvim-fuzzy'  " Neobundle
-Plugin 'akiyosi/gonvim-fuzzy'     " Vundle
-```
-
-Now you have the following commands available for fuzzy gui search:
-
-```
-GonvimFuzzyFiles   - For Files
-GonvimFuzzyBLines  - For Lines in the Current File
-GonvimFuzzyAg      - For runing FZF_AG ( searches current directory )
-GonvimFuzzyBuffers - For searching opened Buffers
-GonvimFuzzyResume  - Resume previous fuzzy search
-```
-
 
 ## External file explorer
 
