@@ -6,6 +6,7 @@ NOTE: This page is becoming less maintained and contains information that is not
 * [Smooth scroll](#smooth-scroll)
 * [Minimap](#minimap)
 * [Remote Attachment](#remote-attachment)
+* [WSL Support](#wsl-support)
 
 ### Command line I/F
 
@@ -431,15 +432,25 @@ DesktopNotifications = true
 ```
 
 ### Remote Attachment
-Gonvim supports remote attachment.
+Goneovim supports remote attachment.
 Usage is the same as neovim-qt [remote attachment](https://github.com/equalsraf/neovim-qt/wiki/Remote-attachment).
 
 Usage:
 
 ```
-gonvim --server ~/.local/nvim_remotes/ubuntu
-gonvim --server {host}:{port}
+goneovim --server ~/.local/nvim_remotes/ubuntu
+goneovim --server {host}:{port}
 ```
 
 Note:
 In the remote attachment, workspaces feature are not supported.
+
+### WSL Support
+Goneovim supports WSL in Windows.
+Usage is the same as neovide [WSL Support](https://neovide.dev/command-line-reference.html#wsl).
+
+Usage:
+
+```
+goneovim --wsl[=distribution]
+```
