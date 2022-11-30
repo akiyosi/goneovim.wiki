@@ -88,7 +88,7 @@ Example GoNeovim configuration, showing all possible options:
 ## and restore it at the next startup.
 RestoreWindowGeometry = false
 
-## Editor external font-family, font-siz.
+## Editor external font-family, font-size.
 ## This is the font settings of the graphical UI as an nvim front end.
 ## Fontfamily is
 ## In MacOS, 
@@ -287,19 +287,19 @@ RestoreWindowGeometry = false
 ## The following options specify whether to display a dedicated column in the popupmenu
 ## to display the long text displayed in the `info` part.
 # ShowDetail = true
- 
+
 ## total number to display item
 # Total = 20
- 
+
 ## width of `menu` column
 # MenuWidth = 400
- 
+
 ## width of `info` column
 # InfoWidth = 1
- 
+
 ## width of `detail` column
 # DetailWidth = 250
- 
+
 ## Show digit number which can select item for popupmenu
 # ShowDigit = true
 
