@@ -41,7 +41,7 @@ GoNeovim’s config file is located at
 * On Windows
 
     ```
-    %LOCALAPPSATA%\goneovim\settings.toml
+    %LOCALAPPDATA%\goneovim\settings.toml
     ```
 
     or
