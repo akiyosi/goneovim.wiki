@@ -57,8 +57,17 @@ Example GoNeovim configuration, showing all possible options:
 ## All of the following commented configuration items have default values.
 
 [Editor]
+## If enabled, when the Close button of the application window is clicked,
+## the application will exit without confirmation, even if there are unsaved
+## updates.
+IgnoreSaveConfirmationWithCloseButton = false
+
 ## Makes the application window frameless.
 # BorderlessWindow = false
+
+## Controls whether the title bar is displayed when the borderless 
+## window setting is enabled.
+# HideTitlebar = false
 
 ## Editor minimum window width (>= 400)
 # Width = 800
@@ -75,6 +84,14 @@ Example GoNeovim configuration, showing all possible options:
 
 ## Specifies the amount of scrolling by the mouse wheel. The default value is 1.
 # LineToScroll = 1
+
+## MouseScrollingUnit sets the mode of mouse scrolling. 
+## "line" scrolls in lines.
+## "pixel" scrolls in pixels.
+## "smart" scrolls in pixels when the amount of scrolling is small, and
+##         scrolls in lines when the amount of scrolling is large.
+## The default value is "smart" on macos, and "line" on other operating systems.
+# MouseScrollingUnit = "line"
 
 ## This option makes the whole GUI window in semi-transparent.
 ## This setting also implicitly enables the Drawborder setting
@@ -95,7 +112,7 @@ Example GoNeovim configuration, showing all possible options:
 ## and restore it at the next startup.
 RestoreWindowGeometry = false
 
-## Editor external font-family, font-size.
+## Editor external font-family, font-siz.
 ## This is the font settings of the graphical UI as an nvim front end.
 ## Fontfamily is
 ## In MacOS, 
@@ -149,6 +166,10 @@ RestoreWindowGeometry = false
 ##   "normal", "insert", "replace", "visual", "visual_select",
 ##    "cmdline_normal", "cmdline_insert", "cmdline_replace", etc.
 # ModeEnablingIME = []
+
+## This option allows you to hide the mouse cursor in the gooneovim window 
+## when you type a key, and to redisplay it when you move the mouse cursor again. 
+# HideMouseWhenTyping = false
 
 ## Draw borders on the GUI side instead of the vertical border and status line that nvim draws.
 # DrawWindowSeparator = false
@@ -294,19 +315,19 @@ RestoreWindowGeometry = false
 ## The following options specify whether to display a dedicated column in the popupmenu
 ## to display the long text displayed in the `info` part.
 # ShowDetail = true
-
+ 
 ## total number to display item
 # Total = 20
-
+ 
 ## width of `menu` column
 # MenuWidth = 400
-
+ 
 ## width of `info` column
 # InfoWidth = 1
-
+ 
 ## width of `detail` column
 # DetailWidth = 250
-
+ 
 ## Show digit number which can select item for popupmenu
 # ShowDigit = true
 
@@ -327,15 +348,6 @@ RestoreWindowGeometry = false
 
 ## Specifies the width of the minimap.
 # Width = 100
-
-
-## Configure the markdown preview feature
-[Markdown]
-# Disable = false
-
-## Specifying code highlighting styles
-# CodeHlStyle = "github"
-
 
 [SideBar]
 ## Specifies whether to show the external sidebar or not.
@@ -365,6 +377,7 @@ RestoreWindowGeometry = false
 
 ## Specifies whether the last exited session should be restored at the next startup.
 # RestoreSession = false
+
 ```
 
 
