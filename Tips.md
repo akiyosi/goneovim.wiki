@@ -76,6 +76,27 @@ function guifontwinscale(n)
 end
 ```
 
+### Remove slash-l and other diacritical popup menus
+
+In MacOS, when you hold down certain Roman character keys in an editor, a little menu might pop up. It lists variants of the character with diacritical marks attached.  Here are examples for "a", "e", and "L" in goneovim/nvim insert mode:
+
+<img width="270" alt="a_diacritical_popup" src="https://user-images.githubusercontent.com/1836941/216237761-c430aacc-5819-4dff-bdaf-b89bc84c2144.png">
+<img width="271" alt="e_diacritical_popup" src="https://user-images.githubusercontent.com/1836941/216237861-8210d0d0-7270-4e11-a100-8a3e7c98a82b.png">
+<img width="248" alt="capL_diacritical_popup" src="https://user-images.githubusercontent.com/1836941/216237888-92d6d3e3-2e9c-4e2e-ba34-af9732c6accc.png">
+
+This isn't very useful in nvim, since the normal behavior of nvim is to repeat the character when you hold down a key in insert mode. A similar behavior occurs in normal mode: for example, if you hold down the "l" (lowercase "L") key to move the cursor to the right, you'll see a menu for an "l" with a slash through it:
+
+<img width="223" alt="l_diacritical_popup" src="https://user-images.githubusercontent.com/1836941/216241813-8462b05b-9ebf-4c74-8ada-92d44f449d68.png">
+
+
+You can ignore the popups, but if you want to get rid of them, enter the following command at a shell prompt:
+```
+defaults write -app goneovim ApplePressAndHoldEnabled -bool false
+```
+(If you want to disable to popups for all applications, see this Stackexchange answer: https://apple.stackexchange.com/questions/452748/on-macos-how-can-you-enable-repeated-keys-but-only-for-specific-apps/452755#452755 .)
+
+If you want to enter characters with diacritical remarks in goneovim, another way to do it is with an alternative keyboard.  You can enable one of these in `System Preferences`/`Keyboard`/`Input Sources`.  There are options there to allow you to switch keyboards.  Then, for example, if you use the _US International - PC_ keyboard, typing "`" followed by "e" will enter "è".)
+
 
 ## Integration with `nvr`
 
@@ -101,3 +122,4 @@ nvr --remote FILE1
 nvr --remote-send 'iabc<cr><esc>'
 nvr --remote-expr 'map([1,2,3], "v:val + 1")'
 ```
+
