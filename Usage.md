@@ -39,15 +39,10 @@ GoNeovim’s config file is located at
     ```
 
 * On Windows
+    Same as MacOS, Linux if XDG_CONFIG_HOME is defined. If not, it is as follows.
 
     ```
-    %LOCALAPPDATA%\goneovim\settings.toml
-    ```
-
-    or
-
-    ```
-    %USERPROFILE%\.goneovim\settings.toml
+    %USERPROFILE%\.config\goneovim\settings.toml
     ```
 
 Example GoNeovim configuration, showing all possible options:
