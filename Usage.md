@@ -468,3 +468,15 @@ Usage:
 ```
 goneovim --wsl[=distribution]
 ```
+
+To use the default WSL distribution, you can use:
+
+```
+goneovim --wsl
+```
+
+To use a non-default distribution, such as `openSUSE-Tumbleweed`, you can use:
+
+```
+goneovim --wsl=openSUSE-Tumbleweed
+```
