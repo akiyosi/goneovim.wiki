@@ -44,14 +44,14 @@ function guifontscale(n)
             h_num = h_num + n
             buildnewgf = buildnewgf .. "h" .. tostring(h_num)
         elseif v:find("w", 1, true) == 1 then
+            w_num = tonumber(v:sub(2))
             if h_num then
-                w_num = tonumber(v:sub(2))
                 ratio = w_num / h_num
                 w_num = (h_num + n) * ratio
-                buildnewgf = buildnewgf .. "w" .. string.format("%.2f", w_num)
             else
-                goto continue
+                w_num = w_num + n
             end
+            buildnewgf = buildnewgf .. "w" .. string.format("%.2f", w_num)
         else
             v = string.gsub(v, " ", "_")
             buildnewgf = buildnewgf .. v
@@ -59,7 +59,6 @@ function guifontscale(n)
         if k ~= #gfa and v ~= "" then
             buildnewgf = buildnewgf .. ":"
         end
-        ::continue::
     end
 
     local setcmd = "set guifont=" .. buildnewgf
