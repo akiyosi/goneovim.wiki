@@ -36,6 +36,12 @@ Help Options:
   -h, --help          Show this help message
 ```
 
+On Windows, you can display the help using the following command:
+
+```
+goneovim /? | more
+```
+
 ### Configuration
 GoNeovim’s config file is located at 
 
