@@ -82,7 +82,7 @@ function guifontwinscale(n)
 end
 ```
 
-### Remove slash-l and other diacritical popup menus
+## Remove slash-l and other diacritical popup menus
 
 In MacOS, when you hold down certain Roman character keys in an editor, a little menu might pop up. It lists variants of the character with diacritical marks attached.  Here are examples for "a", "e", and "L" in goneovim/nvim insert mode:
 
