@@ -129,3 +129,11 @@ nvr --remote-send 'iabc<cr><esc>'
 nvr --remote-expr 'map([1,2,3], "v:val + 1")'
 ```
 
+
+## Output debug logs for Qt layer
+Qt layer logging can be controlled by the following environment variables, set as follows for Windows
+
+```
+set QT_LOGGING_RULES=*.debug=true
+set QT_MESSAGE_PATTERN=[%{time hh:mm:ss.zzz}] %{message}
+```
